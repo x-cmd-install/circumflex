@@ -14,11 +14,11 @@ x install circumflex
 
 ## Code insight
 
-Total: **32,003** lines of code across **254** files in the top 5 languages.
+Total: **32,027** lines of code across **255** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 31,053 | 4,060 | 8,987 | 235 |
+| Go | 31,077 | 4,060 | 8,991 | 236 |
 | AsciiDoc | 277 | 0 | 125 | 1 |
 | Bash | 269 | 98 | 59 | 1 |
 | Html | 249 | 1 | 9 | 16 |
@@ -32,7 +32,7 @@ Total: **32,003** lines of code across **254** files in the top 5 languages.
 ## Release
 
 - **Latest**: `5.1` (2026-10-04)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-06
 - **Assets in release**: 6
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **32,003** lines of code across **254** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 150 · **Open PRs**: 3 · **Closed issues**: 42 · **Open issues**: 1 · **Commits**: 2878
+- **Releases**: 94 · **Merged PRs**: 150 · **Open PRs**: 3 · **Closed issues**: 43 · **Open issues**: 0 · **Commits**: 2880
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-06 | 0 | 6 | 1 | 0 | 1 | 8 |
-| 90d | 2026-09-06 | 1 | 8 | 2 | 0 | 1 | 19 |
-| last180d | 2026-06-08 | 4 | 17 | 3 | 0 | 1 | 290 |
-| 360d | 2025-12-10 | 10 | 29 | 3 | 6 | 1 | 607 |
-| last720d | 2024-12-15 | 11 | 54 | 3 | 10 | 1 | 638 |
+| 30d | 2026-11-06 | 0 | 4 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 6 | 1 | 1 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 7 | 2 | 1 | 0 | 0 |
+| last180d | 2026-06-09 | 4 | 17 | 3 | 1 | 0 | 0 |
+| 360d | 2025-12-11 | 10 | 29 | 3 | 7 | 0 | 0 |
+| last720d | 2024-12-16 | 11 | 53 | 3 | 11 | 0 | 640 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for circumflex lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:08:23Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:23:13Z._
