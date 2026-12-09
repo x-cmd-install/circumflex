@@ -32,27 +32,27 @@ Total: **32,027** lines of code across **255** files in the top 5 languages.
 ## Release
 
 - **Latest**: `5.1` (2026-10-04)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 2,118 · **Forks**: 49 · **Open issues**: 43 · **Contributors**: 9
+- **Stars**: 2,119 · **Forks**: 49 · **Open issues**: 43 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 150 · **Open PRs**: 4 · **Closed issues**: 43 · **Open issues**: 0 · **Commits**: 2880
+- **Releases**: 94 · **Merged PRs**: 150 · **Open PRs**: 3 · **Closed issues**: 43 · **Open issues**: 0 · **Commits**: 2881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 4 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-09 | 0 | 6 | 1 | 1 | 0 | 9 |
-| 90d | 2026-09-09 | 1 | 7 | 3 | 1 | 0 | 20 |
-| last180d | 2026-06-11 | 4 | 17 | 4 | 1 | 0 | 279 |
-| 360d | 2025-12-13 | 10 | 29 | 4 | 7 | 0 | 608 |
-| last720d | 2024-12-18 | 11 | 53 | 4 | 11 | 0 | 639 |
+| 30d | 2026-11-09 | 0 | 3 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-10 | 0 | 6 | 0 | 1 | 0 | 10 |
+| 90d | 2026-09-10 | 1 | 7 | 2 | 1 | 0 | 21 |
+| last180d | 2026-06-12 | 4 | 17 | 3 | 1 | 0 | 280 |
+| 360d | 2025-12-14 | 10 | 29 | 3 | 7 | 0 | 609 |
+| last720d | 2024-12-19 | 11 | 53 | 3 | 11 | 0 | 640 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for circumflex lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:29:15Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:31:51Z._
