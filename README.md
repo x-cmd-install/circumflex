@@ -41,18 +41,18 @@ Total: **32,027** lines of code across **255** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 150 · **Open PRs**: 3 · **Closed issues**: 43 · **Open issues**: 0 · **Commits**: 2881
+- **Releases**: 94 · **Merged PRs**: 150 · **Open PRs**: 4 · **Closed issues**: 43 · **Open issues**: 0 · **Commits**: 2881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 3 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-14 | 0 | 5 | 0 | 1 | 0 | 10 |
-| 90d | 2026-09-14 | 1 | 6 | 2 | 1 | 0 | 20 |
-| last180d | 2026-06-16 | 4 | 16 | 3 | 1 | 0 | 279 |
-| 360d | 2025-12-18 | 10 | 28 | 3 | 7 | 0 | 609 |
-| last720d | 2024-12-23 | 11 | 53 | 3 | 11 | 0 | 640 |
+| 30d | 2026-11-14 | 0 | 3 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-15 | 0 | 5 | 1 | 1 | 0 | 10 |
+| 90d | 2026-09-15 | 1 | 6 | 3 | 1 | 0 | 20 |
+| last180d | 2026-06-17 | 4 | 16 | 4 | 1 | 0 | 279 |
+| 360d | 2025-12-19 | 10 | 28 | 4 | 7 | 0 | 609 |
+| last720d | 2024-12-24 | 11 | 53 | 4 | 11 | 0 | 640 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for circumflex lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:15:26Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:24:37Z._
