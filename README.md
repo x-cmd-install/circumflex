@@ -47,12 +47,12 @@ Total: **32,027** lines of code across **255** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 3 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-15 | 0 | 5 | 1 | 1 | 0 | 10 |
-| 90d | 2026-09-15 | 1 | 6 | 3 | 1 | 0 | 20 |
-| last180d | 2026-06-17 | 4 | 16 | 4 | 1 | 0 | 279 |
-| 360d | 2025-12-19 | 10 | 28 | 4 | 7 | 0 | 609 |
-| last720d | 2024-12-24 | 11 | 53 | 4 | 11 | 0 | 640 |
+| 30d | 2026-11-15 | 0 | 3 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-16 | 0 | 5 | 1 | 1 | 0 | 10 |
+| 90d | 2026-09-16 | 1 | 6 | 2 | 1 | 0 | 20 |
+| last180d | 2026-06-18 | 4 | 16 | 4 | 1 | 0 | 279 |
+| 360d | 2025-12-20 | 10 | 28 | 4 | 7 | 0 | 609 |
+| last720d | 2024-12-25 | 11 | 53 | 4 | 11 | 0 | 640 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for circumflex lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:24:37Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:58:47Z._
