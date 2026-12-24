@@ -91,6 +91,17 @@
     - mo.issa.ok+nix@gmail.com
   licenses:
     - AGPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: circumflex
+  visiblename: circumflex
+  version: "5.1"
+  origversion: null
+  status: newest
+  summary: Command line tool for browsing Hacker News in your terminal
+  maintainers:
+    - mo.issa.ok+nix@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: circumflex
   visiblename: circumflex
@@ -124,3 +135,27 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
+- repo: vaur
+  srcname: circumflex
+  binname: circumflex
+  visiblename: circumflex
+  version: "5.0"
+  origversion: 5.0-1
+  status: outdated
+  summary: A command line tool for browsing Hacker News in your terminal
+  maintainers:
+    - maxjmax@aur
+  licenses:
+    - custom
+- repo: vaur
+  srcname: circumflex-bin
+  binname: circumflex-bin
+  visiblename: circumflex-bin
+  version: "5.0"
+  origversion: 5.0-1
+  status: outdated
+  summary: A command line tool for browsing Hacker News in your terminal. Pre-compiled.
+  maintainers:
+    - maxjmax@aur
+  licenses:
+    - custom
