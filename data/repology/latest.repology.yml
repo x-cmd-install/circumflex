@@ -1,3 +1,14 @@
+- repo: stalix_dev
+  srcname: bin/clx
+  binname: bin/clx
+  visiblename: bin/clx
+  version: "5.1"
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: aur
   srcname: circumflex
   binname: circumflex
@@ -114,17 +125,6 @@
   licenses:
     - MIT
 - repo: stalix
-  srcname: bin/clx
-  binname: bin/clx
-  visiblename: bin/clx
-  version: "5.1"
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
   srcname: bin/clx
   binname: bin/clx
   visiblename: bin/clx
